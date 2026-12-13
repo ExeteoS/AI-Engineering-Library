@@ -1,24 +1,57 @@
 # AI Engineering Library
 
-**An open engineering knowledge and development project focused on AI Agent Engineering and AI-assisted Software Engineering.**
+An open engineering project focused on researching, designing, building, orchestrating, evaluating, and improving AI agent systems and AI-assisted software engineering workflows.
 
-## Русский
+## Mission
 
-AI Engineering Library объединяет исследования, инженерные практики и практические эксперименты в структурированную, проверяемую и повторно используемую систему знаний и компонентов.
+Transform fragmented knowledge, research, and practical experiments into structured, verifiable, reusable engineering solutions.
 
-Основное направление: **AI Agent Engineering**. Поддерживающая дисциплина: **AI-assisted Software Engineering**.
+## Primary Focus
 
-[Перейти к русской версии](https://github.com/ExeteoS/AI-Engineering-Library/blob/ru/README.md)
+**AI Agent Engineering** — agent architecture and design, context and knowledge, memory, tools, orchestration, evaluation, reliability, security, and governance.
 
-## English
+**Supporting discipline:** AI-assisted Software Engineering. Agent engineering must remain grounded in software engineering fundamentals: software architecture, programming, data structures, APIs, testing, and the software lifecycle.
 
-AI Engineering Library brings together research, engineering practices, and practical experiments into a structured, verifiable, and reusable system of knowledge and components.
+## Principles
 
-Primary focus: **AI Agent Engineering**. Supporting discipline: **AI-assisted Software Engineering**.
+- Evidence over assumptions.
+- Simplicity over unnecessary complexity.
+- Explicit requirements over ambiguous instructions.
+- Verifiable results over claims of completion.
+- Reusable solutions over isolated fixes.
+- Transparency of limitations, dependencies, and risks.
+- Controlled and deliberate evolution.
 
-[Read the English version](https://github.com/ExeteoS/AI-Engineering-Library/blob/en/README.md)
+## Knowledge Status
+
+- **Hypothesis** — an idea requiring investigation.
+- **Proposal** — a possible solution under consideration.
+- **Decision** — an explicitly accepted project choice.
+- **Experiment** — a solution tested in a defined environment.
+- **Validated** — a solution supported by repeatable verification.
+- **Deprecated** — a previously accepted solution no longer recommended.
+
+## Logical Layers
+
+1. **Foundation** — mission, scope, terminology, principles, and quality criteria.
+2. **Engineering Knowledge** — agent architecture, context, memory, tools, orchestration, security, evaluation, and reliability.
+3. **Reusable Components** — instructions, skills, templates, patterns, and verification procedures.
+4. **Validation and Evolution** — experiments, results, limitations, failure analysis, and controlled improvement.
+
+This is a logical model, not a mandatory directory structure. Physical organization should follow demonstrated project needs.
+
+## Current Stage: Foundation Research
+
+Priorities:
+1. Establish the mission and project boundaries.
+2. Define the core engineering domains.
+3. Establish terminology and knowledge classification.
+4. Define quality and validation criteria.
+5. Design the minimal logical architecture.
+6. Create and validate the first reusable engineering component.
+
+Every significant step must answer three questions: what problem does it solve, why is this approach preferable to alternatives, and how will the result be verified?
 
 ---
 
-**Project stage:** Foundation Research  
-**Principle:** Evidence over assumptions. Verifiable results over claims.
+[Русская версия](https://github.com/ExeteoS/AI-Engineering-Library/blob/ru/README.md)
