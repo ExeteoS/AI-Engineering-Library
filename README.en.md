@@ -12,6 +12,20 @@ Transform fragmented knowledge, research, and practical experiments into structu
 
 **Supporting discipline:** AI-assisted Software Engineering. Agent engineering must remain grounded in software engineering fundamentals: software architecture, programming, data structures, APIs, testing, and the software lifecycle.
 
+## Engineering Domains
+
+1. Software engineering fundamentals.
+2. AI agent architecture and design.
+3. Context and knowledge engineering.
+4. Memory and information management.
+5. Agent tools and integrations.
+6. Orchestration and workflows.
+7. Evaluation, testing, and reliability.
+8. Security and governance.
+9. Research methodology and technical communication.
+
+These are knowledge domains, not a directory structure.
+
 ## Principles
 
 - Evidence over assumptions.
@@ -20,16 +34,33 @@ Transform fragmented knowledge, research, and practical experiments into structu
 - Verifiable results over claims of completion.
 - Reusable solutions over isolated fixes.
 - Transparency of limitations, dependencies, and risks.
-- Controlled and deliberate evolution.
+- Model and platform independence wherever practical.
+- Human oversight for consequential or irreversible actions.
+- Continuous evaluation and controlled evolution.
 
 ## Knowledge Status
 
-- **Hypothesis** — an idea requiring investigation.
+Status is described by three independent fields.
+
+| Field | Values | Question |
+|---|---|---|
+| Decision | Proposal, Decision, Rejected, Deprecated | Has it been accepted? |
+| Evidence | Hypothesis, Experiment, Validated | How well is it supported? |
+| Implementation | Planned, Implemented, not applicable | Has it been built? |
+
 - **Proposal** — a possible solution under consideration.
 - **Decision** — an explicitly accepted project choice.
-- **Experiment** — a solution tested in a defined environment.
-- **Validated** — a solution supported by repeatable verification.
-- **Deprecated** — a previously accepted solution no longer recommended.
+- **Rejected** — a declined proposal.
+- **Deprecated** — a previously accepted decision no longer recommended.
+- **Hypothesis** — a claim requiring investigation.
+- **Experiment** — testing in a defined environment.
+- **Validated** — supported by repeatable verification.
+- **Planned** — implementation is planned.
+- **Implemented** — built; this does not by itself mean Validated.
+
+## Relationship with Artificial Cognitive Research
+
+AI Engineering Library and [Artificial Cognitive Research (ACR)](https://github.com/ExeteoS/Artificial-Cognitive-Research) are independent projects. Material from ACR enters the Library only after generalization and verification. ACR adopts Library methods by its own decision and is not automatically bound by them.
 
 ## Logical Layers
 
