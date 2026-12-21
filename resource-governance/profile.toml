@@ -1,0 +1,14 @@
+version = "0.2"
+mode = "on_demand"
+max_extra_documents = 2
+max_extra_bytes = 4096
+parallel_default = false
+unknown_budget = "single_low_cost"
+# Рекомендательные ограничения на дополнительное чтение за задачу, не квота провайдера.
+[routes]
+planning = "TASK-PREFLIGHT.md"
+budget = "RESOURCE-POLICY.md"
+routing = "EXECUTION-MATRIX.md"
+execution = "EXECUTION-TRACE.md"
+recovery = "RECOVERY-PROTOCOL.md"
+evaluation = "RESOURCE-EVALUATION.md"
