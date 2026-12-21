@@ -1,0 +1,4 @@
+# AGENTS · v0.2
+Decision: Proposal | Evidence: Hypothesis | Implementation: Implemented (pilot; not validated)
+
+Entry point. For simple tasks, concise global rules suffice. For substantial tasks, perform a preflight. If guidance is missing, read profile.toml and only the relevant route documents. Links are references, not recursive dependencies. Reuse current guidance. After a version change, context loss or file update, refresh only affected sections. Profile limits apply cumulatively per task to additional policy documents, excluding this entry and the profile. Obtain approval before exceeding them; never skip mandatory safety checks. If unavailable, report the limitation and do not claim full compliance. Mandatory environment rules and owner restrictions take precedence. Author: Yaroslav (ExeteoS) Bogdanovich. CC BY 4.0, see ../LICENSE.
