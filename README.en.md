@@ -87,7 +87,7 @@ Every significant step must answer three questions: what problem does it solve, 
 
 The Russian version is canonical: semantic changes are first formulated and accepted there. The English version is a synchronized adaptation for an English-speaking audience. Wording and examples may differ, but project decisions, statuses, and verification criteria must remain aligned.
 
-Both versions should be updated in the same commit. If a synchronized update is not possible, the English version must be explicitly marked as out of date until synchronization is complete.
+Both language branches should be updated in the same publication, using separate commits. If a synchronized update is not possible, the English version must be explicitly marked as out of date until synchronization is complete.
 
 ## Licensing
 
@@ -109,3 +109,5 @@ When redistributing project material, retain the supplied attribution, license, 
 The recommendation to preserve a complete provenance chain expresses the author's preference; it is not an additional legal condition of CC BY 4.0 or MIT.
 
 **Canonical repository:** https://github.com/ExeteoS/AI-Engineering-Library
+
+[Current English branch and Resource Governance](https://github.com/ExeteoS/AI-Engineering-Library/tree/en)

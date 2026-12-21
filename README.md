@@ -1,21 +1,19 @@
 # AI Engineering Library
 
-**An open engineering knowledge and development project focused on AI Agent Engineering and AI-assisted Software Engineering.**
+[Русский](https://github.com/ExeteoS/AI-Engineering-Library/tree/ru) · [English](https://github.com/ExeteoS/AI-Engineering-Library/tree/en) · [Index](https://github.com/ExeteoS/AI-Engineering-Library/tree/main)
 
-## Documentation
+Открытая библиотека инженерных решений для AI-агентов. Выберите язык выше.
 
-- [Русская версия (каноническая)](README.ru.md)
-- [English version](README.en.md)
+An open library of engineering practices for AI agents. Select a language above.
 
-Русская версия является канонической. Английская версия поддерживается как синхронизированная адаптация.
+## Resource Governance 0.2 · Experimental
 
-## Licensing
+[Установка и кейс](https://github.com/ExeteoS/AI-Engineering-Library/tree/ru/resource-governance) · [Installation and case study](https://github.com/ExeteoS/AI-Engineering-Library/tree/en/resource-governance)
 
-- Non-code materials: [CC BY 4.0](LICENSE).
-- Source code and software: [MIT License](LICENSE-CODE).
-- [Attribution and provenance guidance](ATTRIBUTION.md).
+Codex · Kilo Code · Cline | Linux · Python 3.9+
 
-**Project stage:** Foundation Research  
-**Principle:** Evidence over assumptions. Verifiable results over claims.
+Программные ограничения не гарантируются. Экономия токенов не измерялась.
 
-**Author:** Yaroslav (ExeteoS) Bogdanovich
+Instructions do not enforce runtime limits. Token savings were not measured.
+
+Yaroslav (ExeteoS) Bogdanovich · [CC BY 4.0](LICENSE) · [MIT](LICENSE-CODE) · [Attribution](ATTRIBUTION.md)
