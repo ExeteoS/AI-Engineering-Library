@@ -25,3 +25,5 @@ RG-EXP-009 does not isolate a cause. Different tasks preclude client ranking. To
 Decision: Proposal | Evidence: Experiment | Implementation: Implemented (pilot)
 
 3383 bytes is the original RG-EXP-002 report, not a measurement of revised files. The public installer, translations and clarified Kilo adapter were prepared after the pilot. Four isolated installer tests passed for each localization on Linux; the pilot clients were not rerun. Matched-condition trials are still required, including terminal reuse across tasks.
+
+Experiment describes pilot observations. Hypothesis in AGENTS.md refers to expected policy effectiveness. [Next test](../RESEARCH.md).

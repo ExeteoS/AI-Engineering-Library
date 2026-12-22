@@ -77,13 +77,9 @@ This is a logical model, not a mandatory directory structure. Physical organizat
 
 ## Current Stage: Foundation Research
 
-Priorities:
-1. Establish the mission and project boundaries.
-2. Define the core engineering domains.
-3. Establish terminology and knowledge classification.
-4. Define quality and validation criteria.
-5. Design the minimal logical architecture.
-6. Create and validate the first reusable engineering component.
+The mission, nine engineering domains, four logical layers and three status fields are documented. The first component, Resource Governance v0.2, is available as an experimental Linux pilot. Nine observations identify scenarios for replication. Token savings were not measured.
+
+[Case studies and six proposed directions](RESEARCH.md). The first candidate for evaluation is compliance with reading limits while maintaining answer accuracy.
 
 Every significant step must answer three questions: what problem does it solve, why is this approach preferable to alternatives, and how will the result be verified?
 
